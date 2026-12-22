@@ -1,0 +1,6 @@
+{
+  "name": "RepoPulse — GitHub Health & Portfolio Analyzer",
+  "description": "Analyze any public GitHub user or repository to visualize commit activity, language breakdown, issue and PR trends, and README quality.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
